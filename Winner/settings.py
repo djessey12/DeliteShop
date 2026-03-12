@@ -17,6 +17,7 @@ DEBUG = os.environ.get('DEBUG', 'False') == 'True'
 # ✅ ALLOWED_HOSTS pour Railway
 ALLOWED_HOSTS = [
     '.railway.app',
+    'deliteshop.ipnetinstitute.net',
     '127.0.0.1',
     'localhost',
 ]
